@@ -1,0 +1,48 @@
+Package: com.viberepo.dynamicfifteen
+Name: DynamicFifteen
+Version: 1.0.0~beta
+Architecture: iphoneos-arm64
+Description: Experimental Dynamic Island for iOS 15 (1.0.0 Beta).
+ This is the very first version of DynamicFifteen that I'm releasing to the public! So far it has only been tried on an iPhone 6s running iOS 15.8.8, and I highly recommend using it on Home button iPhones. Got questions or found a bug? Contact me on X (Twitter) at @nalumben.
+ .
+ FEATURES SO FAR
+ - Smooth animations as the island changes from one activity to another
+ - A single silent mode pop-up, shown right on the island, with a wiggling bell
+ - Music support with album art and moving bars (still a bit glitchy, and the bars don't follow the beat)
+ - Music controls with a progress bar: play, pause and skip
+ - Music stays out of your way while you're in the app that's playing it
+ - Charging pop-up with your battery percentage
+ - Unlock animation
+ - Notification banners that sit just below the island
+ - Clock moved to the left to make room (hides the carrier name)
+ - Adjustable size and position, with switches for each feature
+ .
+ HOW TO USE
+ 1. After installing, restart SpringBoard from the Dopamine app.
+ 2. Open Settings, then DynamicFifteen, to adjust the island and turn features on or off.
+ 3. While music is playing and you're outside the music app, tap the island to open the app.
+ 4. Press and hold the island for music controls. Swipe up on it to close them, or just wait a few seconds.
+ 5. If something goes wrong, uninstall DynamicFifteen in Sileo.
+ .
+ EXTRA NOTES
+ Like I said, this version isn't stable and could cause issues, including when unlocking your phone. It's only the first one, after all. For the best experience, use GesturesXV, or some parts of the interface may malfunction.
+ .
+ My recommended settings:
+ - Width: 100
+ - Height: 30
+ - Distance from top: 6.0 to 10.0
+ .
+ You don't have to use these. Some people may want a much bigger or smaller Dynamic Island. I'm looking forward to more customization, better stability and support for more devices.
+ .
+ Requires a rootless jailbreak on iOS 15 and an A8 to A11 device.
+Maintainer: VibeRepo 15
+Author: VibeRepo 15
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 16.0), mobilesubstrate, preferenceloader
+Conflicts: com.claude.islandsix, com.claude.islandsix.audio
+Replaces: com.claude.islandsix, com.claude.islandsix.audio
+Filename: ./DynamicFifteen_1.0.0-beta_iphoneos-arm64.deb
+Size: 26200
+MD5sum: 2d45b804d2a90d41f69c2da14ee82016
+SHA256: bbffe9a6a18ffede9f7e8eadb48116572add6a5107105b5f908b9d06510fe879
+

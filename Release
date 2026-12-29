@@ -1,0 +1,14 @@
+Origin: VibeRepo 15
+Label: VibeRepo 15
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: iOS 15 tweaks. Most work here is or will be vibecoded (written by AI).
+MD5Sum:
+ 90cf8a9bdc905171cb7a39a271969a5b 2580 Packages
+ c644e4c5d580fb6a045559ae9c9ce4f5 1428 Packages.gz
+SHA256:
+ 2cb43a948e9f732e8bfb780899974ab9784e2d032cb5fb592597f96c0729b46e 2580 Packages
+ 4f651c6709e7c0ed48d3facb579f69a9e02941387bc27d936afc9f2c9f028ba3 1428 Packages.gz
