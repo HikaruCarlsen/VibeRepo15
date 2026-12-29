@@ -7,8 +7,8 @@ Architectures: iphoneos-arm64
 Components: main
 Description: iOS 15 tweaks. Most work here is or will be vibecoded (written by AI).
 MD5Sum:
- 90cf8a9bdc905171cb7a39a271969a5b 2580 Packages
- c644e4c5d580fb6a045559ae9c9ce4f5 1428 Packages.gz
+ 5d5db7a0ea323e5115f4d99b7564d5df 2798 Packages
+ b582af7ebd834fa4838b4a15577aa1db 1544 Packages.gz
 SHA256:
- 2cb43a948e9f732e8bfb780899974ab9784e2d032cb5fb592597f96c0729b46e 2580 Packages
- 4f651c6709e7c0ed48d3facb579f69a9e02941387bc27d936afc9f2c9f028ba3 1428 Packages.gz
+ 9a3c409138a21e26c48e846309665fb59eb88e1612895ee7cf5998b8968e62ee 2798 Packages
+ b70192a9d8589ddf77d9d10987c841425e30759d4c30e406d9f4600ea86dbd53 1544 Packages.gz

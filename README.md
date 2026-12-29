@@ -2,9 +2,22 @@
 
 iOS 15 tweaks. Most work here is or will be vibecoded (written by AI).
 
-## DynamicFifteen 1.0.0 Beta
+## DynamicFifteen 1.0.0 Beta 2
 
 This is the very first version of DynamicFifteen that I'm releasing to the public! So far it has only been tried on an iPhone 6s running iOS 15.8.8, and I highly recommend using it on Home button iPhones. Got questions or found a bug? Contact me on X (Twitter) at @nalumben.
+
+### Patch notes (1.0.0 Beta 2)
+
+Added:  
+Opacity Slider  
+Better Width Options  
+Better Height Options  
+Expanded Distance From Top  
+"Locked" Icon When Locked  
+Notch Mode (EXPERIMENTAL)
+
+Removed:  
+Nothing (for now)
 
 ### Features so far
 
@@ -19,7 +32,7 @@ This is the very first version of DynamicFifteen that I'm releasing to the publi
 - Clock moved to the left to make room (hides the carrier name)
 - Adjustable size and position, with switches for each feature
 
-### Instructions
+### How to use
 
 1. After installing, restart SpringBoard from the Dopamine app.
 2. Open Settings, then DynamicFifteen, to adjust the island and turn features on or off.
@@ -29,12 +42,13 @@ This is the very first version of DynamicFifteen that I'm releasing to the publi
 
 ### Extra notes
 
-Like I said before, this version is not stable and has the possibility of causing issues. This is only the first version afterall. If you want an optimal experience using this tweak, make sure to use GesturesXV or some UI elements may malfunction.
+Like I said, this version isn't stable and could cause issues, including when unlocking your phone. It's only the first one, after all. For the best experience, use GesturesXV, or some parts of the interface may malfunction.
 
-### My recommended settings for DynamicFifteen:
+My recommended settings:
 - Width: 100
 - Height: 30
 - Distance from top: 6.0 to 10.0
-You are not forced to use these settings as they are just recommendations. Some people may prefer a way bigger or way smaller Dynamic Island. Anyway, I am looking forward to greater customization, better stability, and extended access for other devices.
 
-{Requires a jailbroken iPhone (preferably A8-A11) running iOS 15.0-iOS 15.8.8. This may be changed if anyone gives notice on wider support}
+You don't have to use these. Some people may want a much bigger or smaller Dynamic Island. I'm looking forward to more customization, better stability and support for more devices.
+
+Requires a rootless jailbreak on iOS 15 and an A8 to A11 device.

@@ -1,9 +1,21 @@
 Package: com.viberepo.dynamicfifteen
 Name: DynamicFifteen
-Version: 1.0.0~beta
+Version: 1.0.0~beta2
 Architecture: iphoneos-arm64
-Description: Experimental Dynamic Island for iOS 15 (1.0.0 Beta).
+Description: Experimental Dynamic Island for iOS 15 (1.0.0 Beta 2).
  This is the very first version of DynamicFifteen that I'm releasing to the public! So far it has only been tried on an iPhone 6s running iOS 15.8.8, and I highly recommend using it on Home button iPhones. Got questions or found a bug? Contact me on X (Twitter) at @nalumben.
+ .
+ PATCH NOTES (1.0.0 Beta 2)
+ Added:
+ Opacity Slider
+ Better Width Options
+ Better Height Options
+ Expanded Distance From Top
+ "Locked" Icon When Locked
+ Notch Mode (EXPERIMENTAL)
+ .
+ Removed:
+ Nothing (for now)
  .
  FEATURES SO FAR
  - Smooth animations as the island changes from one activity to another
@@ -41,8 +53,8 @@ Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 16.0), mobilesubstrate, preferenceloader
 Conflicts: com.claude.islandsix, com.claude.islandsix.audio
 Replaces: com.claude.islandsix, com.claude.islandsix.audio
-Filename: ./DynamicFifteen_1.0.0-beta_iphoneos-arm64.deb
-Size: 26200
-MD5sum: 2d45b804d2a90d41f69c2da14ee82016
-SHA256: bbffe9a6a18ffede9f7e8eadb48116572add6a5107105b5f908b9d06510fe879
+Filename: ./DynamicFifteen_1.0.0-beta2_iphoneos-arm64.deb
+Size: 28476
+MD5sum: 9ce901ba56cd3beab37e2e4dad9526c0
+SHA256: 168c0bb44ea4e80efd6cbba16ce521f75ea848f288445cbf472ab4e00f4dc415
 
