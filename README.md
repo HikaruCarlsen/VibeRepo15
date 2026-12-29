@@ -19,7 +19,7 @@ This is the very first version of DynamicFifteen that I'm releasing to the publi
 - Clock moved to the left to make room (hides the carrier name)
 - Adjustable size and position, with switches for each feature
 
-### How to use
+### Instructions
 
 1. After installing, restart SpringBoard from the Dopamine app.
 2. Open Settings, then DynamicFifteen, to adjust the island and turn features on or off.
@@ -29,13 +29,12 @@ This is the very first version of DynamicFifteen that I'm releasing to the publi
 
 ### Extra notes
 
-Like I said, this version isn't stable and could cause issues, including when unlocking your phone. It's only the first one, after all. For the best experience, use GesturesXV, or some parts of the interface may malfunction.
+Like I said before, this version is not stable and has the possibility of causing issues. This is only the first version afterall. If you want an optimal experience using this tweak, make sure to use GesturesXV or some UI elements may malfunction.
 
-My recommended settings:
+### My recommended settings for DynamicFifteen:
 - Width: 100
 - Height: 30
 - Distance from top: 6.0 to 10.0
+You are not forced to use these settings as they are just recommendations. Some people may prefer a way bigger or way smaller Dynamic Island. Anyway, I am looking forward to greater customization, better stability, and extended access for other devices.
 
-You don't have to use these. Some people may want a much bigger or smaller Dynamic Island. I'm looking forward to more customization, better stability and support for more devices.
-
-Requires a rootless jailbreak on iOS 15 and an A8 to A11 device.
+{Requires a jailbroken iPhone (preferably A8-A11) running iOS 15.0-iOS 15.8.8. This may be changed if anyone gives notice on wider support}
